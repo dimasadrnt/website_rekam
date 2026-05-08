@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rekam — eBMR for Pharma</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">R</span>
+        <span class="logo-text">ekam</span>
+        <span class="logo-badge">by eBMR</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features" data-en="Features" data-id="Fitur">Features</a></li>
+        <li><a href="#how-it-works" data-en="How it Works" data-id="Cara Kerja">How it Works</a></li>
+        <li><a href="#compliance" data-en="Compliance" data-id="Kepatuhan">Compliance</a></li>
+        <li><a href="#contact" data-en="Contact" data-id="Kontak">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" onclick="toggleLang()">🇮🇩 ID</button>
+        <a href="#contact" class="btn btn-primary" data-en="Request Demo" data-id="Minta Demo">Request Demo</a>
+      </div>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features" data-en="Features" data-id="Fitur">Features</a>
+      <a href="#how-it-works" data-en="How it Works" data-id="Cara Kerja">How it Works</a>
+      <a href="#compliance" data-en="Compliance" data-id="Kepatuhan">Compliance</a>
+      <a href="#contact" data-en="Contact" data-id="Kontak">Contact</a>
+      <a href="#contact" class="btn btn-primary" data-en="Request Demo" data-id="Minta Demo">Request Demo</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span data-en="Built for Indonesian Pharma & GMP Compliance" data-id="Dirancang untuk Farmasi Indonesia & Kepatuhan GMP">Built for Indonesian Pharma &amp; GMP Compliance</span>
+        </div>
+        <h1 class="hero-title">
+          <span data-en="Digitize Your" data-id="Digitalisasi">Digitize Your</span>
+          <br />
+          <span class="hero-highlight" id="rotatingWord">Batch Records</span>
+          <br />
+          <span data-en="The Right Way" data-id="Dengan Cara yang Benar">The Right Way</span>
+        </h1>
+        <p class="hero-sub" data-en="Rekam replaces paper-based BMRs with a smart, BPOM-ready digital platform — reducing errors, accelerating batch releases, and keeping your team inspection-ready at all times." data-id="Rekam menggantikan BMR berbasis kertas dengan platform digital yang cerdas dan siap BPOM — mengurangi kesalahan, mempercepat rilis batch, dan menjaga tim Anda selalu siap inspeksi.">
+          Rekam replaces paper-based BMRs with a smart, BPOM-ready digital platform — reducing errors, accelerating batch releases, and keeping your team inspection-ready at all times.
+        </p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-primary btn-lg" data-en="Request a Demo" data-id="Minta Demo">Request a Demo</a>
+          <a href="#how-it-works" class="btn btn-ghost btn-lg" data-en="See How It Works" data-id="Lihat Cara Kerjanya">See How It Works</a>
+        </div>
+        <div class="hero-trust">
+          <span data-en="Trusted by" data-id="Dipercaya oleh">Trusted by</span>
+          <div class="trust-logos">
+            <span class="trust-item">🏭 Pharma Manufacturers</span>
+            <span class="trust-sep">·</span>
+            <span class="trust-item">🧪 CDMO Partners</span>
+            <span class="trust-sep">·</span>
+            <span class="trust-item">📋 BPOM Inspectors</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="mockup-card">
+          <div class="mockup-header">
+            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            <span class="mockup-title" data-en="Batch Record #BR-2024-0892" data-id="Rekam Batch #BR-2024-0892">Batch Record #BR-2024-0892</span>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-row">
+              <div class="mockup-label" data-en="Product" data-id="Produk">Product</div>
+              <div class="mockup-val">Amoxicillin 500mg</div>
+              <div class="mockup-status status-ok" data-en="Verified" data-id="Terverifikasi">Verified</div>
+            </div>
+            <div class="mockup-row">
+              <div class="mockup-label" data-en="Batch Size" data-id="Ukuran Batch">Batch Size</div>
+              <div class="mockup-val">100,000 units</div>
+              <div class="mockup-status status-ok" data-en="Verified" data-id="Terverifikasi">Verified</div>
+            </div>
+            <div class="mockup-row">
+              <div class="mockup-label" data-en="Yield" data-id="Hasil">Yield</div>
+              <div class="mockup-val">98.7%</div>
+              <div class="mockup-status status-ok" data-en="In Range" data-id="Dalam Batas">In Range</div>
+            </div>
+            <div class="mockup-row">
+              <div class="mockup-label" data-en="QA Sign-off" data-id="Persetujuan QA">QA Sign-off</div>
+              <div class="mockup-val">Dr. Putri A.</div>
+              <div class="mockup-status status-pending" data-en="Pending" data-id="Menunggu">Pending</div>
+            </div>
+            <div class="mockup-progress">
+              <div class="progress-label">
+                <span data-en="Batch Completion" data-id="Penyelesaian Batch">Batch Completion</span>
+                <span>87%</span>
+              </div>
+              <div class="progress-bar"><div class="progress-fill" style="width:87%"></div></div>
+            </div>
+            <div class="mockup-actions">
+              <button class="mock-btn mock-btn-primary" data-en="Approve &amp; Sign" data-id="Setujui &amp; Tanda Tangani">Approve &amp; Sign</button>
+              <button class="mock-btn mock-btn-ghost" data-en="View Audit Trail" data-id="Lihat Jejak Audit">View Audit Trail</button>
+            </div>
+          </div>
+        </div>
+        <div class="floating-notif notif-1">
+          <span class="notif-icon">✅</span>
+          <div>
+            <div class="notif-title" data-en="Deviation Resolved" data-id="Deviasi Diselesaikan">Deviation Resolved</div>
+            <div class="notif-sub" data-en="Auto-logged to audit trail" data-id="Tercatat otomatis ke jejak audit">Auto-logged to audit trail</div>
+          </div>
+        </div>
+        <div class="floating-notif notif-2">
+          <span class="notif-icon">⚡</span>
+          <div>
+            <div class="notif-title" data-en="3x Faster Release" data-id="3x Lebih Cepat">3x Faster Release</div>
+            <div class="notif-sub" data-en="vs. paper-based BMR" data-id="vs. BMR berbasis kertas">vs. paper-based BMR</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="stats-bar">
+    <div class="container stats-inner">
+      <div class="stat-item">
+        <div class="stat-num">90%</div>
+        <div class="stat-desc" data-en="Reduction in documentation errors" data-id="Pengurangan kesalahan dokumentasi">Reduction in documentation errors</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <div class="stat-num">3×</div>
+        <div class="stat-desc" data-en="Faster batch release cycle" data-id="Siklus rilis batch lebih cepat">Faster batch release cycle</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <div class="stat-num">100%</div>
+        <div class="stat-desc" data-en="BPOM & GMP audit trail coverage" data-id="Cakupan jejak audit BPOM & GMP">BPOM &amp; GMP audit trail coverage</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <div class="stat-num">0</div>
+        <div class="stat-desc" data-en="Paper forms needed" data-id="Formulir kertas yang dibutuhkan">Paper forms needed</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="problem" id="problem">
+    <div class="container">
+      <div class="section-label" data-en="The Problem" data-id="Masalahnya">The Problem</div>
+      <h2 class="section-title" data-en="Paper BMRs are slowing you down." data-id="BMR kertas menghambat Anda.">Paper BMRs are slowing you down.</h2>
+      <p class="section-sub" data-en="Indonesian pharma manufacturers spend thousands of hours on manual documentation — creating compliance risk, slowing inspections, and delaying product releases." data-id="Produsen farmasi Indonesia menghabiskan ribuan jam untuk dokumentasi manual — menciptakan risiko kepatuhan, memperlambat inspeksi, dan menunda pelepasan produk.">
+        Indonesian pharma manufacturers spend thousands of hours on manual documentation — creating compliance risk, slowing inspections, and delaying product releases.
+      </p>
+      <div class="problem-grid">
+        <div class="problem-card">
+          <div class="problem-icon">📄</div>
+          <h3 data-en="Stacks of Paper" data-id="Tumpukan Kertas">Stacks of Paper</h3>
+          <p data-en="Hundreds of pages per batch, prone to illegible handwriting, missing signatures, and lost forms." data-id="Ratusan halaman per batch, rentan terhadap tulisan tangan yang tidak terbaca, tanda tangan yang hilang, dan formulir yang tercecer.">Hundreds of pages per batch, prone to illegible handwriting, missing signatures, and lost forms.</p>
+        </div>
+        <div class="problem-card">
+          <div class="problem-icon">⏳</div>
+          <h3 data-en="Slow QA Reviews" data-id="Tinjauan QA yang Lambat">Slow QA Reviews</h3>
+          <p data-en="Days of manual review before a batch can be released — holding back cash flow and delivery timelines." data-id="Hari-hari tinjauan manual sebelum batch dapat dirilis — menahan arus kas dan jadwal pengiriman.">Days of manual review before a batch can be released — holding back cash flow and delivery timelines.</p>
+        </div>
+        <div class="problem-card">
+          <div class="problem-icon">🔍</div>
+          <h3 data-en="BPOM Inspection Anxiety" data-id="Kekhawatiran Inspeksi BPOM">BPOM Inspection Anxiety</h3>
+          <p data-en="Preparing records for regulatory inspection takes weeks of frantic searching and manual compilation." data-id="Mempersiapkan catatan untuk inspeksi regulasi membutuhkan berminggu-minggu pencarian yang melelahkan dan kompilasi manual.">Preparing records for regulatory inspection takes weeks of frantic searching and manual compilation.</p>
+        </div>
+        <div class="problem-card">
+          <div class="problem-icon">❌</div>
+          <h3 data-en="Human Error Risk" data-id="Risiko Kesalahan Manusia">Human Error Risk</h3>
+          <p data-en="Manual data entry across shifts leads to transcription errors, missed steps, and costly deviations." data-id="Entri data manual antar shift menyebabkan kesalahan transkripsi, langkah yang terlewat, dan deviasi yang mahal.">Manual data entry across shifts leads to transcription errors, missed steps, and costly deviations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-label" data-en="Platform Capabilities" data-id="Kemampuan Platform">Platform Capabilities</div>
+      <h2 class="section-title" data-en="Everything your manufacturing team needs." data-id="Semua yang dibutuhkan tim manufaktur Anda.">Everything your manufacturing team needs.</h2>
+      <p class="section-sub" data-en="Rekam is built ground-up for GMP-regulated pharma environments — covering every step from template setup to batch release." data-id="Rekam dibangun dari awal untuk lingkungan farmasi berregulasi GMP — mencakup setiap langkah dari pengaturan template hingga rilis batch.">
+        Rekam is built ground-up for GMP-regulated pharma environments — covering every step from template setup to batch release.
+      </p>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">📋</div>
+          <h3 data-en="Digital BMR Templates" data-id="Template BMR Digital">Digital BMR Templates</h3>
+          <p data-en="Build once, reuse forever. Create structured batch record templates that mirror your approved manufacturing procedures." data-id="Buat sekali, gunakan selamanya. Buat template rekam batch terstruktur yang mencerminkan prosedur manufaktur Anda yang telah disetujui.">Build once, reuse forever. Create structured batch record templates that mirror your approved manufacturing procedures.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">✍️</div>
+          <h3 data-en="Electronic Signatures" data-id="Tanda Tangan Elektronik">Electronic Signatures</h3>
+          <p data-en="21 CFR Part 11 &amp; BPOM-compliant e-signatures with role-based access and multi-level approval workflows." data-id="Tanda tangan elektronik 21 CFR Part 11 &amp; sesuai BPOM dengan akses berbasis peran dan alur kerja persetujuan multi-level.">21 CFR Part 11 &amp; BPOM-compliant e-signatures with role-based access and multi-level approval workflows.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h3 data-en="Immutable Audit Trail" data-id="Jejak Audit yang Tidak Dapat Diubah">Immutable Audit Trail</h3>
+          <p data-en="Every action, every change, every sign-off is automatically logged with timestamp and user — ready for any inspection." data-id="Setiap tindakan, setiap perubahan, setiap persetujuan dicatat secara otomatis dengan cap waktu dan pengguna — siap untuk inspeksi apa pun.">Every action, every change, every sign-off is automatically logged with timestamp and user — ready for any inspection.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⚠️</div>
+          <h3 data-en="Deviation Management" data-id="Manajemen Deviasi">Deviation Management</h3>
+          <p data-en="Capture, investigate, and close deviations in-context with CAPA linking and real-time notifications to QA." data-id="Tangkap, investigasi, dan tutup deviasi dalam konteks dengan tautan CAPA dan notifikasi real-time ke QA.">Capture, investigate, and close deviations in-context with CAPA linking and real-time notifications to QA.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3 data-en="Real-Time Dashboards" data-id="Dasbor Real-Time">Real-Time Dashboards</h3>
+          <p data-en="Live production status, batch progress, and quality metrics visible to QA, production, and management simultaneously." data-id="Status produksi langsung, kemajuan batch, dan metrik kualitas terlihat oleh QA, produksi, dan manajemen secara bersamaan.">Live production status, batch progress, and quality metrics visible to QA, production, and management simultaneously.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔗</div>
+          <h3 data-en="ERP & LIMS Integration" data-id="Integrasi ERP & LIMS">ERP &amp; LIMS Integration</h3>
+          <p data-en="Connect Rekam with your existing ERP and laboratory systems to eliminate double-entry and synchronize data across your plant." data-id="Hubungkan Rekam dengan sistem ERP dan laboratorium Anda yang ada untuk menghilangkan entri ganda dan menyinkronkan data di seluruh pabrik Anda.">Connect Rekam with your existing ERP and laboratory systems to eliminate double-entry and synchronize data across your plant.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-label" data-en="How It Works" data-id="Cara Kerja">How It Works</div>
+      <h2 class="section-title" data-en="From paper chaos to digital clarity in 3 steps." data-id="Dari kekacauan kertas ke kejelasan digital dalam 3 langkah.">From paper chaos to digital clarity in 3 steps.</h2>
+      <div class="steps-container">
+        <div class="step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3 data-en="Configure Your Templates" data-id="Konfigurasi Template Anda">Configure Your Templates</h3>
+            <p data-en="Work with our implementation team to digitize your existing BMR formats. Map your SOPs, specify critical control points, and define approval hierarchies." data-id="Bekerja dengan tim implementasi kami untuk mendigitalkan format BMR Anda yang ada. Petakan SOP Anda, tentukan titik kontrol kritis, dan definisikan hierarki persetujuan.">Work with our implementation team to digitize your existing BMR formats. Map your SOPs, specify critical control points, and define approval hierarchies.</p>
+          </div>
+          <div class="step-visual step-visual-1">
+            <div class="step-card">
+              <div class="step-card-icon">📝</div>
+              <div class="step-card-text" data-en="Template Editor" data-id="Editor Template">Template Editor</div>
+              <div class="step-card-sub">BMR-2024 · Tablet Manufacturing</div>
+            </div>
+          </div>
+        </div>
+        <div class="step step-reverse">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3 data-en="Execute with Digital Workflows" data-id="Eksekusi dengan Alur Kerja Digital">Execute with Digital Workflows</h3>
+            <p data-en="Production operators follow guided digital steps on tablets or PCs. Each step is validated, timed, and signed off in real time — no paper, no guesswork." data-id="Operator produksi mengikuti langkah digital yang dipandu di tablet atau PC. Setiap langkah divalidasi, diberi waktu, dan ditandatangani secara real time — tanpa kertas, tanpa spekulasi.">Production operators follow guided digital steps on tablets or PCs. Each step is validated, timed, and signed off in real time — no paper, no guesswork.</p>
+          </div>
+          <div class="step-visual step-visual-2">
+            <div class="step-card">
+              <div class="step-card-icon">⚡</div>
+              <div class="step-card-text" data-en="Live Execution" data-id="Eksekusi Langsung">Live Execution</div>
+              <div class="step-card-sub" data-en="Step 4/12 · Granulation" data-id="Langkah 4/12 · Granulasi">Step 4/12 · Granulation</div>
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3 data-en="Review, Approve & Release" data-id="Tinjau, Setujui & Rilis">Review, Approve &amp; Release</h3>
+            <p data-en="QA reviews the complete digital record, signs off electronically, and releases the batch — all within Rekam. Inspection-ready reports generated instantly." data-id="QA meninjau rekam digital lengkap, menandatangani secara elektronik, dan merilis batch — semuanya dalam Rekam. Laporan siap inspeksi dihasilkan secara instan.">QA reviews the complete digital record, signs off electronically, and releases the batch — all within Rekam. Inspection-ready reports generated instantly.</p>
+          </div>
+          <div class="step-visual step-visual-3">
+            <div class="step-card">
+              <div class="step-card-icon">✅</div>
+              <div class="step-card-text" data-en="Batch Released" data-id="Batch Dirilis">Batch Released</div>
+              <div class="step-card-sub" data-en="QA Approved · Ready to ship" data-id="Disetujui QA · Siap kirim">QA Approved · Ready to ship</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPLIANCE -->
+  <section class="compliance" id="compliance">
+    <div class="container compliance-inner">
+      <div class="compliance-content">
+        <div class="section-label" data-en="Compliance First" data-id="Kepatuhan Pertama">Compliance First</div>
+        <h2 class="section-title left" data-en="Built to meet every regulatory standard." data-id="Dibangun untuk memenuhi setiap standar regulasi.">Built to meet every regulatory standard.</h2>
+        <p class="section-sub left" data-en="Rekam is designed with BPOM and international GMP requirements at its core — so you're always audit-ready, not audit-scrambling." data-id="Rekam dirancang dengan persyaratan BPOM dan GMP internasional sebagai intinya — sehingga Anda selalu siap audit, bukan panik saat audit.">
+          Rekam is designed with BPOM and international GMP requirements at its core — so you're always audit-ready, not audit-scrambling.
+        </p>
+        <div class="compliance-badges">
+          <div class="compliance-badge">
+            <div class="badge-icon">🇮🇩</div>
+            <div class="badge-info">
+              <div class="badge-name">BPOM CPOB</div>
+              <div class="badge-desc" data-en="Indonesian GMP" data-id="CPOB Indonesia">Indonesian GMP</div>
+            </div>
+          </div>
+          <div class="compliance-badge">
+            <div class="badge-icon">🌐</div>
+            <div class="badge-info">
+              <div class="badge-name">ICH Q10</div>
+              <div class="badge-desc" data-en="Pharmaceutical Quality System" data-id="Sistem Mutu Farmasi">Pharmaceutical Quality System</div>
+            </div>
+          </div>
+          <div class="compliance-badge">
+            <div class="badge-icon">📋</div>
+            <div class="badge-info">
+              <div class="badge-name">21 CFR Part 11</div>
+              <div class="badge-desc" data-en="Electronic Records & Signatures" data-id="Rekam & Tanda Tangan Elektronik">Electronic Records &amp; Signatures</div>
+            </div>
+          </div>
+          <div class="compliance-badge">
+            <div class="badge-icon">🔐</div>
+            <div class="badge-info">
+              <div class="badge-name">ALCOA+</div>
+              <div class="badge-desc" data-en="Data Integrity Principles" data-id="Prinsip Integritas Data">Data Integrity Principles</div>
+            </div>
+          </div>
+          <div class="compliance-badge">
+            <div class="badge-icon">🌏</div>
+            <div class="badge-info">
+              <div class="badge-name">PIC/S GMP</div>
+              <div class="badge-desc" data-en="SEA Regulatory Alignment" data-id="Keselarasan Regulasi SEA">SEA Regulatory Alignment</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="compliance-visual">
+        <div class="audit-card">
+          <div class="audit-header">
+            <span class="audit-dot"></span>
+            <span data-en="Audit Trail — Live" data-id="Jejak Audit — Langsung">Audit Trail — Live</span>
+          </div>
+          <div class="audit-list">
+            <div class="audit-item">
+              <div class="audit-time">14:32:01</div>
+              <div class="audit-desc" data-en="Step 3 completed by Operator: Budi S." data-id="Langkah 3 diselesaikan oleh Operator: Budi S.">Step 3 completed by Operator: Budi S.</div>
+            </div>
+            <div class="audit-item">
+              <div class="audit-time">14:35:22</div>
+              <div class="audit-desc" data-en="Deviation #D-042 raised — Weight OOS" data-id="Deviasi #D-042 dilaporkan — Berat OOS">Deviation #D-042 raised — Weight OOS</div>
+            </div>
+            <div class="audit-item">
+              <div class="audit-time">14:41:08</div>
+              <div class="audit-desc" data-en="Deviation #D-042 investigated by QA: Putri A." data-id="Deviasi #D-042 diselidiki oleh QA: Putri A.">Deviation #D-042 investigated by QA: Putri A.</div>
+            </div>
+            <div class="audit-item">
+              <div class="audit-time">14:55:44</div>
+              <div class="audit-desc" data-en="CAPA assigned — Recalibrate Scale Unit 3" data-id="CAPA ditetapkan — Kalibrasi Ulang Timbangan Unit 3">CAPA assigned — Recalibrate Scale Unit 3</div>
+            </div>
+            <div class="audit-item highlight">
+              <div class="audit-time">15:02:17</div>
+              <div class="audit-desc" data-en="Batch approved &amp; released by QA Manager" data-id="Batch disetujui &amp; dirilis oleh Manajer QA">Batch approved &amp; released by QA Manager</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-label" data-en="What Our Users Say" data-id="Apa Kata Pengguna Kami">What Our Users Say</div>
+      <h2 class="section-title" data-en="Trusted by pharma professionals across Indonesia." data-id="Dipercaya oleh profesional farmasi di seluruh Indonesia.">Trusted by pharma professionals across Indonesia.</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"</div>
+          <p data-en="Rekam cut our batch record review time from 3 days to under 4 hours. Our QA team is finally focused on quality, not paperwork." data-id="Rekam memotong waktu tinjauan rekam batch kami dari 3 hari menjadi kurang dari 4 jam. Tim QA kami akhirnya fokus pada kualitas, bukan dokumen.">Rekam cut our batch record review time from 3 days to under 4 hours. Our QA team is finally focused on quality, not paperwork.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">RA</div>
+            <div>
+              <div class="author-name">Dr. Rina Agustina</div>
+              <div class="author-title" data-en="Head of QA, PT Farma Nusantara" data-id="Kepala QA, PT Farma Nusantara">Head of QA, PT Farma Nusantara</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"</div>
+          <p data-en="During our last BPOM inspection, we retrieved 6 months of batch records in under 10 minutes. The inspector was visibly impressed." data-id="Selama inspeksi BPOM terakhir kami, kami mengambil 6 bulan rekam batch dalam waktu kurang dari 10 menit. Inspektur tampak terkesan.">During our last BPOM inspection, we retrieved 6 months of batch records in under 10 minutes. The inspector was visibly impressed.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">HS</div>
+            <div>
+              <div class="author-name">Hendra Santoso</div>
+              <div class="author-title" data-en="Plant Manager, PT Medika Prima" data-id="Manajer Pabrik, PT Medika Prima">Plant Manager, PT Medika Prima</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"</div>
+          <p data-en="Implementation was smooth. The Rekam team understood pharma workflows deeply — they didn't need us to explain what GMP means." data-id="Implementasi berjalan lancar. Tim Rekam memahami alur kerja farmasi secara mendalam — mereka tidak perlu kami jelaskan apa itu GMP.">Implementation was smooth. The Rekam team understood pharma workflows deeply — they didn't need us to explain what GMP means.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SW</div>
+            <div>
+              <div class="author-name">Sari Widiastuti</div>
+              <div class="author-title" data-en="Regulatory Affairs Director, PT BioFarindo" data-id="Direktur Regulatory Affairs, PT BioFarindo">Regulatory Affairs Director, PT BioFarindo</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section class="cta-section" id="contact">
+    <div class="container cta-inner">
+      <div class="cta-content">
+        <h2 data-en="Ready to go paperless?" data-id="Siap beralih tanpa kertas?">Ready to go paperless?</h2>
+        <p data-en="Join pharma manufacturers across Indonesia who are modernizing their batch record process with Rekam. Request a personalized demo today." data-id="Bergabunglah dengan produsen farmasi di seluruh Indonesia yang memodernisasi proses rekam batch mereka dengan Rekam. Minta demo personal hari ini.">
+          Join pharma manufacturers across Indonesia who are modernizing their batch record process with Rekam. Request a personalized demo today.
+        </p>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <input type="text" placeholder="Full Name / Nama Lengkap" required />
+            <input type="email" placeholder="Work Email / Email Kerja" required />
+          </div>
+          <div class="form-row">
+            <input type="text" placeholder="Company / Perusahaan" required />
+            <select>
+              <option value="" data-en="Company Size" data-id="Ukuran Perusahaan">Company Size</option>
+              <option>1–50</option>
+              <option>51–200</option>
+              <option>201–500</option>
+              <option>500+</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-full" data-en="Request Your Free Demo" data-id="Minta Demo Gratis Anda">Request Your Free Demo</button>
+          <p class="form-note" data-en="No commitment required. Our team will respond within 1 business day." data-id="Tidak ada komitmen yang diperlukan. Tim kami akan merespons dalam 1 hari kerja.">No commitment required. Our team will respond within 1 business day.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-mark">R</span>
+          <span class="logo-text">ekam</span>
+          <span class="logo-badge">by eBMR</span>
+        </a>
+        <p data-en="Digital batch manufacturing records for Indonesian pharma. Built for BPOM. Built for GMP." data-id="Rekam batch manufaktur digital untuk farmasi Indonesia. Dibangun untuk BPOM. Dibangun untuk GMP.">Digital batch manufacturing records for Indonesian pharma. Built for BPOM. Built for GMP.</p>
+        <div class="social-links">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Email">✉</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4 data-en="Product" data-id="Produk">Product</h4>
+          <a href="#features" data-en="Features" data-id="Fitur">Features</a>
+          <a href="#compliance" data-en="Compliance" data-id="Kepatuhan">Compliance</a>
+          <a href="#how-it-works" data-en="How It Works" data-id="Cara Kerja">How It Works</a>
+          <a href="#" data-en="Pricing" data-id="Harga">Pricing</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-en="Company" data-id="Perusahaan">Company</h4>
+          <a href="#" data-en="About eBMR" data-id="Tentang eBMR">About eBMR</a>
+          <a href="#" data-en="Careers" data-id="Karir">Careers</a>
+          <a href="#contact" data-en="Contact" data-id="Kontak">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-en="Legal" data-id="Legal">Legal</h4>
+          <a href="#" data-en="Privacy Policy" data-id="Kebijakan Privasi">Privacy Policy</a>
+          <a href="#" data-en="Terms of Service" data-id="Syarat Layanan">Terms of Service</a>
+          <a href="#" data-en="Data Processing" data-id="Pemrosesan Data">Data Processing</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span data-en="© 2024 eBMR Technologies. All rights reserved." data-id="© 2024 eBMR Technologies. Semua hak dilindungi.">© 2024 eBMR Technologies. All rights reserved.</span>
+        <span data-en="Made with ❤️ in Indonesia" data-id="Dibuat dengan ❤️ di Indonesia">Made with ❤️ in Indonesia</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
